@@ -1,0 +1,97 @@
+# Personal Information
+Name: Abdullah Tahir
+Profession: Web & AI Developer
+Email: abdullahbintahir42@gmail.com
+Phone: +92 304 5972323
+Location: Faisalabad, Pakistan
+LinkedIn: https://linkedin.com/in/abdullah-tahir-23ntucs1004
+GitHub: https://github.com/AbdullahbinTahir42
+
+# Professional Summary
+I am a backend developer skilled in Python, Django, and FastAPI. I build scalable web apps and APIs, and have hands-on experience integrating machine learning features into backend systems. I focus on clean code, database design, and continuous improvement.
+
+# Technical Skills
+## Core Competencies
+- Python Programming: Good
+- Django Framework: Good
+- FastAPI Framework: Good
+- SQL & Databases: Good
+- RESTful APIs: Good
+- HTML/CSS: Moderate
+- AI/ML Integration: Hands-on
+- Matplotlib: Moderate
+
+# Education
+BS Artificial Intelligence at National Textile University (NTU), Faisalabad (Sep 2023 – Present)
+
+# Projects
+
+## HR Job Portal API
+Description: An intelligent FastAPI backend for a job portal, featuring AI resume parsing with Google Gemini, JWT authentication, and a complete admin dashboard.
+Technologies: FastAPI, Python, SQLAlchemy, Google Gemini, JWT
+GitHub: https://github.com/AbdullahbinTahir42/remote_job
+
+## HR Job Portal Frontend
+Description: A responsive and interactive user interface built with React and Tailwind CSS. It features secure user authentication, a dynamic job board, profile management, and a seamless resume upload experience.
+Technologies: React, Tailwind CSS, React Router, Axios
+GitHub: https://github.com/AbdullahbinTahir42/frontend
+Live Demo: https://hr.growvy.online/
+
+## Resume Analyzer
+Description: A Python and Machine Learning project to analyze CVs (3rd semester project).
+Technologies: Python, Machine Learning
+GitHub: https://github.com/AbdullahbinTahir42/3rd-Semester-project
+
+## E-commerce Store API
+Description: A complete backend for an online store built with FastAPI, including product management, a shopping cart, order processing, and a full-featured admin panel.
+Technologies: FastAPI, Python, SQLAlchemy, JWT
+GitHub: https://github.com/AbdullahbinTahir42/loja_backend
+
+## E-commerce Store Frontend
+Description: A clean and modern UI for an online store, built with React. Allows users to browse products by category, manage a shopping cart, and complete a secure checkout process.
+Technologies: React, Tailwind CSS, Redux Toolkit, React Router
+GitHub: https://github.com/AbdullahbinTahir42/loja_frontend
+
+## Online Study App
+Description: Built using Django backend, similar to an online rooms system.
+Technologies: Python, Django
+GitHub: https://github.com/AbdullahbinTahir42/studyapp
+
+## Inventory Management System
+Description: Built using FastAPI and SQLAlchemy with SQLite for managing products and stock via RESTful APIs.
+Technologies: Python, FastAPI, SQLAlchemy
+GitHub: https://github.com/AbdullahbinTahir42/inventory_system_FastAPI
+
+## Candy Crush-inspired Game
+Description: Made in C++ using a function-based approach (1st semester project).
+Technologies: C++
+GitHub: https://github.com/AbdullahbinTahir42/First-Semester
+
+## Space Invader Game
+Description: Developed using Pygame for practicing 2D game development.
+Technologies: Python, Pygame
+GitHub: https://github.com/AbdullahbinTahir42/SpaceInvader
+
+## Finance Tracker
+Description: A Python application for tracking personal finances, featuring data visualization with Matplotlib.
+Technologies: Python, Matplotlib
+GitHub: https://github.com/AbdullahbinTahir42/LearnPython
+
+# Frequently Asked Questions
+Q: What is your name?
+A: My name is Abdullah Tahir.
+
+Q: What do you do?
+A: I'm a Web & AI Developer specializing in backend development with Python, Django, and FastAPI.
+
+Q: Where do you study?
+A: I'm currently pursuing a BS in Artificial Intelligence at National Textile University (NTU), Faisalabad.
+
+Q: What are your technical skills?
+A: My core technical skills include Python, Django, FastAPI, SQL databases, RESTful APIs, and AI/ML integration. I also have experience with frontend technologies like React and Tailwind CSS.
+
+Q: Can I see your projects?
+A: Yes, I have several projects on my GitHub profile including a HR Job Portal, E-commerce Store, Resume Analyzer, and various other applications. You can find them all at https://github.com/AbdullahbinTahir42.
+
+Q: How can I contact you?
+A: You can reach me via email at abdullahbintahir42@gmail.com or phone at +92 304 5972323. You can also connect with me on LinkedIn: https://linkedin.com/in/abdullah-tahir-23ntucs1004.
