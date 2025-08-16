@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>AI Chat Assistant</title>
+  <title>Abdullah's AI Assistant</title>
   <style>
     :root {
       --primary-color: #4285f4;
@@ -11,6 +11,7 @@
       --bot-bubble: #f1f1f1;
       --text-color: #333;
       --light-text: #666;
+      --assistant-color: #5c6bc0; /* New color for assistant branding */
     }
     
     .chat-container {
@@ -28,10 +29,11 @@
       overflow: hidden;
       transition: all 0.3s ease;
       z-index: 1000;
+      border: 1px solid var(--assistant-color); /* Added border */
     }
     
     .chat-header {
-      background: var(--primary-color);
+      background: var(--assistant-color); /* Changed to assistant color */
       color: white;
       padding: 15px;
       display: flex;
@@ -42,6 +44,9 @@
     .chat-header h3 {
       margin: 0;
       font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
     
     .chat-header .close-btn {
@@ -94,6 +99,17 @@
       background: var(--bot-bubble);
       color: var(--text-color);
       border-bottom-left-radius: 5px;
+      position: relative;
+    }
+    
+    /* Added assistant identifier */
+    .bot-bubble::before {
+      content: "Abdullah's AI:";
+      display: block;
+      font-size: 0.8em;
+      color: var(--assistant-color);
+      margin-bottom: 3px;
+      font-weight: bold;
     }
     
     .message-time {
@@ -106,6 +122,21 @@
       border-top: 1px solid #eee;
       display: flex;
       background: white;
+      position: relative;
+    }
+    
+    /* Added watermark */
+    .chat-input-area::after {
+      content: "Ask me about Abdullah Tahir";
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      padding: 0 10px;
+      font-size: 0.7rem;
+      color: var(--assistant-color);
+      font-style: italic;
     }
     
     .chat-input {
@@ -119,11 +150,11 @@
     }
     
     .chat-input:focus {
-      border-color: var(--primary-color);
+      border-color: var(--assistant-color); /* Changed to assistant color */
     }
     
     .send-btn {
-      background: var(--primary-color);
+      background: var(--assistant-color); /* Changed to assistant color */
       color: white;
       border: none;
       border-radius: 50%;
@@ -138,7 +169,7 @@
     }
     
     .send-btn:hover {
-      background: #3367d6;
+      background: #3949ab; /* Darker shade */
     }
     
     .typing-indicator {
@@ -154,27 +185,10 @@
     .typing-dot {
       width: 8px;
       height: 8px;
-      background: var(--light-text);
+      background: var(--assistant-color); /* Changed to assistant color */
       border-radius: 50%;
       margin: 0 2px;
       animation: typingAnimation 1.4s infinite ease-in-out;
-    }
-    
-    .typing-dot:nth-child(1) {
-      animation-delay: 0s;
-    }
-    
-    .typing-dot:nth-child(2) {
-      animation-delay: 0.2s;
-    }
-    
-    .typing-dot:nth-child(3) {
-      animation-delay: 0.4s;
-    }
-    
-    @keyframes typingAnimation {
-      0%, 60%, 100% { transform: translateY(0); }
-      30% { transform: translateY(-5px); }
     }
     
     .chat-launcher {
@@ -183,7 +197,7 @@
       right: 20px;
       width: 60px;
       height: 60px;
-      background: var(--primary-color);
+      background: var(--assistant-color); /* Changed to assistant color */
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -198,6 +212,7 @@
     
     .chat-launcher:hover {
       transform: scale(1.1);
+      background: #3949ab; /* Darker shade */
     }
     
     .hidden {
@@ -210,17 +225,17 @@
   
   <div class="chat-container hidden" id="chatWindow">
     <div class="chat-header">
-      <h3>AI Assistant</h3>
+      <h3>🤖 Abdullah's AI Assistant</h3>
       <button class="close-btn" onclick="toggleChat()">×</button>
     </div>
     <div class="chat-messages" id="chatMessages">
       <div class="message message-bot">
-        <div class="message-bubble bot-bubble">Hello! I'm your AI assistant. How can I help you today?</div>
+        <div class="message-bubble bot-bubble">Hello! I'm Abdullah Tahir's AI assistant. I can answer questions about his professional background, skills, and projects on his behalf. How can I help you today?</div>
         <div class="message-time">Just now</div>
       </div>
     </div>
     <div class="chat-input-area">
-      <input type="text" class="chat-input" id="question" placeholder="Type your message..." onkeypress="checkEnter(event)" />
+      <input type="text" class="chat-input" id="question" placeholder="Ask about Abdullah's work..." onkeypress="checkEnter(event)" />
       <button class="send-btn" onclick="askMe()">→</button>
     </div>
   </div>
